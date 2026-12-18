@@ -1,0 +1,14 @@
+{
+  "name": "block-secrets-hooks",
+  "description": "프롬프트 제출 전 검사 훅 모음",
+  "owner": {
+    "name": "block-secrets-hook"
+  },
+  "plugins": [
+    {
+      "name": "block-secrets",
+      "source": "./plugins/block-secrets",
+      "description": "API 키, 토큰, 개인정보가 든 프롬프트를 전송 전에 차단합니다."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "shell": "bash",
+            "command": "P=\"${CLAUDE_PLUGIN_ROOT}/hooks/block_secrets.py\"; if command -v python >/dev/null 2>&1; then exec python \"$P\"; else exec python3 \"$P\"; fi",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
